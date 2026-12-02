@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aalayam Atlas</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header id="header">
+        <img src="./images/logo.jpg" alt="gopuram">
+        <p>Aalayam Atlas</p>
+        <nav id="navSection">
+            <a href="#home">Home</a>
+            <a href="#explore">Explore Temples</a>
+            <a href="#pilgrim">Pilgrimage Routes</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <h1>AALAYAM ATLAS</h1>
+        <p>Where Heritage Meets Divinity.</p>
+        <div id="option">
+        <a href="#explore">Explore Temples</a>
+        <a href="#pilgrim">Pilgrimage Routes</a></div>
+    </section>
+    <section id="explore">
+        <h2>Explore Temples</h2>
+        <p>Discover the timeless beauty of Tamil Nadu's temples. Explore ancient architecture, fascinating histories, divine legends, and sacred destinations that preserve the rich cultural heritage of our land.</p>
+        
+<div class="search">
+    <input
+        type="text"
+        id="templeSearch"
+        placeholder="Search temples...">
+        <button id="searchBtn">⌕</button>
+</div>
+<div id="sort">
+<select id="sortTemples" class="sortFilter">
+    <option value="">⇵ Sort</option>
+    <option value="az">Name: A to Z</option>
+    <option value="za">Name: Z to A</option>
+</select>
+<select id="filterLocation" class="sortFilter">
+    <option value="">📍 Locations</option>
+    <option value="Tamil Nadu">Tamil Nadu</option>
+    <option value="Madurai">Madurai</option>
+    <option value="Thanjavur">Thanjavur</option>
+    <option value="Rameswaram">Rameswaram</option>
+    <option value="Tiruvannamalai">Tiruvannamalai</option>
+    <option value="Mahabalipuram">Mahabalipuram</option>
+</select></div>
+
+
+<p id="apiStatus"></p>
+
+<div id="templeResults" class="temple-grid"></div>
+<div class="pagination">
+    <button id="prevBtn">Previous</button>
+    <span id="pageNumber">Page 1</span>
+    <button id="nextBtn">Next</button>
+</div>
+
+    </section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
