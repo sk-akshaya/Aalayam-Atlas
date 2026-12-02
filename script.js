@@ -87,6 +87,7 @@ document.getElementById("nextBtn").addEventListener("click", () => {
         displayTemples(currentTemples);
     }
 });
+
 templeSearch.addEventListener("input", () => {
     const searchValue = templeSearch.value.toLowerCase();
     const filteredTemples = temples.filter(temple =>
@@ -96,7 +97,6 @@ templeSearch.addEventListener("input", () => {
     displayTemples(filteredTemples);
 });
 fetchTemples();
-
 
 const sortTemples = document.getElementById("sortTemples");
 sortTemples.addEventListener("change", () => {

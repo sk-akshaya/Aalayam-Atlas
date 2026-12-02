@@ -148,8 +148,6 @@
     color: var(--text);
     max-width: 150px;
 }
-
-
 .api-card {
     background: var(--accent);
     padding: 15px;
