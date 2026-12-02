@@ -1,0 +1,241 @@
+:root {
+  --brand: #294B36;
+  --accent: #D9C56B;
+  --background: #F7F5E9;
+  --secondary: #66865A;
+  --white: #FFFFFF;
+  --text: #292F29;
+}
+#header{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2px;
+    gap:10px;
+    align-items: center;
+    background: var(--brand);
+    border-radius: 2px;
+    color: var(--accent);
+
+}
+#header img{
+    width: 40px;
+    border-radius: 50%;
+}
+#header a{
+    text-decoration: none;
+    color: var(--accent);
+}
+#navSection{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    margin-left: auto;
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    background-image: url("./images/hero.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.hero h1{
+    text-align: center;
+    color: var(--background);
+    font-weight: bold;
+    font-size: 5rem;
+    flex-wrap: wrap;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+.hero p{
+    text-align: center;
+    color: var(--accent);
+    font-size: 2em;
+    margin-top: 5px;
+    font-style: italic;
+}
+.hero a{
+    text-align: center;
+    text-decoration: none;
+    max-width: 150px;
+    gap:20px;
+    background: var(--brand);
+    padding: 15px;
+    border-radius: 20px;
+    color: var(--background);
+}
+#option{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+#explore{
+    background-color: var(--background);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#explore h2{
+    justify-content: center;
+    color: var(--brand);
+    background-color: var(--accent);
+    max-width: 200px;
+    padding:10px;
+    border-radius: 2px;
+    justify-content: center;
+}
+#explore p{
+    color: var(--brand);
+    font-style: italic;
+    flex-wrap: wrap;
+    max-width: 700px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.temple-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 90%;
+    margin: 30px auto;
+}
+#templeSearch{
+    flex:1;
+    min-width: 0;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid var(--secondary);
+    color: var(--text);
+    outline: none;
+}
+#templeSearch::placeholder {
+    color: var(--secondary);
+}
+.search{
+    display: flex;
+    align-items: center;
+    gap:8px;
+    width:80%;
+    max-width: 400px;
+    padding: 10px;
+    border-radius: 20px;
+}
+#searchBtn{
+    border-radius: 50%;
+    outline: none;
+    border: 1px solid var(--secondary);
+    color: var(--white);
+    background-color: var(--brand);
+    font-size: 20px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+
+}
+
+.sortFilter{
+    border-radius: 20px;
+    padding: 10px;
+    background-color: var(--secondary);
+    color: var(--text);
+    max-width: 150px;
+}
+
+
+.api-card {
+    background: var(--accent);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.api-card:hover {
+    transform: translateY(-6px);
+}
+
+.api-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.api-card h3 {
+    color: var(--text);
+}
+
+.api-card p {
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.api-card a {
+    background-color: var(--brand);
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    border: 1px solid var(--secondary);
+    margin-bottom: 5px;
+    text-decoration: none;
+    color: var(--accent);
+    align-items: center;
+}
+
+#apiStatus {
+    color: var(--brand);
+    margin: 20px;
+}
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 25px;
+}
+
+.pagination button {
+    background: var(--brand);
+    color: var(--white);
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .routes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .route-card {
+        width: 85%;
+    }
+}
+
+
+@media(max-width: 900px) {
+    .temple-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .temple-grid {
+        grid-template-columns: 1fr;
+    }
+}
